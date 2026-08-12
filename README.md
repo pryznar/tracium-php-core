@@ -6,7 +6,7 @@
 
 Framework-independent building blocks shared by the official Apirelio PHP SDKs.
 Applications normally install a framework adapter such as
-`apirelio/laravel`, `apirelio/symfony` or `apirelio/nette`; Composer installs
+`apirelio/laravel`, `apirelio/symfony`, `apirelio/nette` or `apirelio/slim`; Composer installs
 this package transitively.
 
 The core owns the stable event contract, customer and application value
@@ -28,4 +28,4 @@ Apirelio\Core\Contracts\EventTransport
 ```
 
 Use `EventFactory` with `EventContext` to produce the same ingestion payload as
-the official Laravel, Symfony and Nette packages.
+the official Laravel, Symfony, Nette and Slim packages.
